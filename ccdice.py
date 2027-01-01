@@ -6,7 +6,7 @@
 # Released under the MIT License. See the LICENSE file for details.
 #
 """
-ccdice.py - Verifier for COLDCARD (Mk4 / Q) dice-roll entropy
+ccdice.py - Verifier for COLDCARD (Mkx / Q) dice-roll entropy
 ============================================================================
 
 WARNING

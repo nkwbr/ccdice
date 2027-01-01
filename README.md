@@ -23,7 +23,7 @@ python3 ccdice.py 24
 
 ## ⚠️ Warning
 
-This script is meant **only to verify** that the COLDCARD (Mk4 / Q) firmware
+This script is meant **only to verify** that the COLDCARD (Mkx / Q) firmware
 correctly implements the `Dice Roll` and `Add some dice rolls into the mix`
 functions.
 
